@@ -31,7 +31,7 @@ from diffusers.utils import (
     logging,
 )
 from diffusers.utils.hub_utils import PushToHubMixin
-from diffusers.models.modeling_utils import load_model_dict_into_meta, load_state_dict
+from diffusers.models.model_loading_utils import load_model_dict_into_meta, load_state_dict
 
 if is_torch_version(">=", "1.9.0"):
     _LOW_CPU_MEM_USAGE_DEFAULT = True
